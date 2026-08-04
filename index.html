@@ -1,0 +1,3725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Serenity Therapy Massage | Riverside, California</title>
+  <meta
+    name="description"
+    content="Serenity Therapy Massage in Riverside, California offers full body massage sessions in a calm, private setting. Call 951-218-6355 to reserve."
+  />
+  <meta name="theme-color" content="#10261f" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MassageBusiness",
+    "name": "Serenity Therapy Massage",
+    "telephone": "+1-951-218-6355",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1820 Columbia Ave Ste B4",
+      "addressLocality": "Riverside",
+      "addressRegion": "CA",
+      "postalCode": "92507",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+
+  <style>
+    /* =========================================================
+       1. DESIGN TOKENS & BASE
+    ========================================================= */
+    :root {
+      --ink: #10261f;
+      --ink-soft: #19382e;
+      --ink-deep: #071510;
+      --ivory: #f8f4eb;
+      --cream: #efe7d8;
+      --sand: #d6c7ae;
+      --champagne: #d8bc82;
+      --gold: #b8934f;
+      --gold-light: #ead6a6;
+      --white: #ffffff;
+      --text: #24332e;
+      --muted: #6e7974;
+      --line: rgba(16, 38, 31, 0.14);
+      --glass: rgba(255, 255, 255, 0.09);
+      --shadow: 0 28px 80px rgba(7, 21, 16, 0.14);
+      --shadow-soft: 0 18px 50px rgba(7, 21, 16, 0.09);
+      --radius-lg: 34px;
+      --radius-md: 24px;
+      --radius-sm: 16px;
+      --container: 1240px;
+      --nav-height: 84px;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Manrope", Arial, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 95px;
+    }
+
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 8% 18%, rgba(216, 188, 130, 0.12), transparent 24rem),
+        radial-gradient(circle at 93% 61%, rgba(16, 38, 31, 0.08), transparent 28rem),
+        var(--ivory);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      background: #d9d1c4;
+      object-fit: cover;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button {
+      border: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    p,
+    h1,
+    h2,
+    h3,
+    h4 {
+      margin-top: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      color: var(--ink);
+      font-family: var(--serif);
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+    }
+
+    h1 {
+      font-size: clamp(3.7rem, 8vw, 7.8rem);
+    }
+
+    h2 {
+      font-size: clamp(2.8rem, 5.8vw, 5.4rem);
+    }
+
+    h3 {
+      font-size: clamp(1.8rem, 3vw, 2.8rem);
+    }
+
+    ::selection {
+      color: var(--white);
+      background: var(--gold);
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold-light);
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: min(calc(100% - 40px), var(--container));
+      margin-inline: auto;
+    }
+
+    .section {
+      position: relative;
+      padding: clamp(88px, 10vw, 150px) 0;
+    }
+
+    .section-tight {
+      padding: clamp(68px, 8vw, 105px) 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      color: var(--gold);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 35px;
+      height: 1px;
+      content: "";
+      background: currentColor;
+    }
+
+    .section-heading {
+      max-width: 820px;
+      margin-bottom: clamp(42px, 6vw, 76px);
+    }
+
+    .section-heading h2 {
+      margin-bottom: 22px;
+    }
+
+    .section-heading p {
+      max-width: 670px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 1.5vw, 1.16rem);
+    }
+
+    .section-heading.center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .section-heading.center p {
+      margin-inline: auto;
+    }
+
+    .section-heading.center .eyebrow::before {
+      display: none;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn {
+      position: relative;
+      display: inline-flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      overflow: hidden;
+      padding: 0 27px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.83rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      transition:
+        transform 220ms ease,
+        box-shadow 220ms ease,
+        color 220ms ease,
+        border-color 220ms ease,
+        background 220ms ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: var(--ink-deep);
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      box-shadow: 0 14px 34px rgba(184, 147, 79, 0.28);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 18px 40px rgba(184, 147, 79, 0.38);
+    }
+
+    .btn-outline-light {
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.38);
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--gold-light);
+      background: rgba(255, 255, 255, 0.13);
+    }
+
+    .btn-outline-dark {
+      color: var(--ink);
+      border-color: rgba(16, 38, 31, 0.23);
+      background: transparent;
+    }
+
+    .btn-outline-dark:hover {
+      color: var(--white);
+      border-color: var(--ink);
+      background: var(--ink);
+    }
+
+    .btn svg {
+      width: 17px;
+      height: 17px;
+      flex: 0 0 auto;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition:
+        opacity 800ms cubic-bezier(.2, .7, .2, 1),
+        transform 800ms cubic-bezier(.2, .7, .2, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================
+       2. NAVIGATION
+    ========================================================= */
+    .site-header {
+      position: fixed;
+      z-index: 1000;
+      top: 0;
+      left: 0;
+      width: 100%;
+      border-bottom: 1px solid transparent;
+      transition:
+        background 300ms ease,
+        border-color 300ms ease,
+        box-shadow 300ms ease;
+    }
+
+    .site-header.scrolled {
+      border-color: rgba(255, 255, 255, 0.09);
+      background: rgba(7, 21, 16, 0.88);
+      box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      display: flex;
+      min-height: var(--nav-height);
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      min-width: 0;
+      align-items: center;
+      gap: 13px;
+      color: var(--white);
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      place-items: center;
+      border: 1px solid rgba(234, 214, 166, 0.45);
+      border-radius: 50%;
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+
+    .brand-copy {
+      display: grid;
+      line-height: 1.08;
+    }
+
+    .brand-copy strong {
+      overflow: hidden;
+      font-family: var(--serif);
+      font-size: 1.3rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .brand-copy small {
+      margin-top: 5px;
+      color: rgba(255, 255, 255, 0.62);
+      font-size: 0.59rem;
+      font-weight: 600;
+      letter-spacing: 0.19em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(18px, 2.2vw, 32px);
+    }
+
+    .nav-links a {
+      position: relative;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.095em;
+      text-transform: uppercase;
+      transition: color 200ms ease;
+    }
+
+    .nav-links a:not(.nav-book)::after {
+      position: absolute;
+      right: 0;
+      bottom: -9px;
+      left: 0;
+      height: 1px;
+      content: "";
+      background: var(--gold-light);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 220ms ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .nav-book {
+      min-height: 43px;
+      padding: 0 20px;
+      border: 1px solid rgba(234, 214, 166, 0.52);
+      border-radius: 999px;
+      color: var(--gold-light) !important;
+    }
+
+    .nav-book:hover {
+      color: var(--ink) !important;
+      background: var(--gold-light);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 46px;
+      height: 46px;
+      cursor: pointer;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 50%;
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .menu-toggle span,
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+      display: block;
+      width: 20px;
+      height: 1px;
+      background: currentColor;
+      transition: transform 240ms ease, opacity 240ms ease;
+    }
+
+    .menu-toggle span {
+      position: relative;
+    }
+
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+      position: absolute;
+      left: 0;
+      content: "";
+    }
+
+    .menu-toggle span::before {
+      top: -6px;
+    }
+
+    .menu-toggle span::after {
+      top: 6px;
+    }
+
+    .menu-toggle.active span {
+      background: transparent;
+    }
+
+    .menu-toggle.active span::before {
+      top: 0;
+      transform: rotate(45deg);
+    }
+
+    .menu-toggle.active span::after {
+      top: 0;
+      transform: rotate(-45deg);
+    }
+
+    /* =========================================================
+       3. HERO
+    ========================================================= */
+    .hero {
+      position: relative;
+      display: grid;
+      min-height: 100svh;
+      align-items: end;
+      overflow: hidden;
+      padding: calc(var(--nav-height) + 80px) 0 clamp(72px, 8vw, 112px);
+      color: var(--white);
+      background: var(--ink-deep);
+    }
+
+    .hero-media,
+    .hero-slide,
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+    }
+
+    .hero-slide {
+      opacity: 0;
+      transform: scale(1.035);
+      transition:
+        opacity 1200ms ease,
+        transform 7500ms linear;
+    }
+
+    .hero-slide.active {
+      opacity: 1;
+      transform: scale(1.095);
+    }
+
+    .hero-slide img {
+      width: 100%;
+      height: 100%;
+      object-position: center;
+    }
+
+    .hero-overlay {
+      background:
+        linear-gradient(90deg, rgba(4, 15, 11, 0.88) 0%, rgba(4, 15, 11, 0.58) 44%, rgba(4, 15, 11, 0.18) 78%),
+        linear-gradient(0deg, rgba(4, 15, 11, 0.78) 0%, transparent 55%),
+        radial-gradient(circle at 76% 26%, rgba(214, 177, 104, 0.20), transparent 28rem);
+    }
+
+    .hero::after {
+      position: absolute;
+      z-index: 1;
+      right: -14vw;
+      bottom: -38vw;
+      width: 65vw;
+      height: 65vw;
+      border: 1px solid rgba(234, 214, 166, 0.15);
+      border-radius: 50%;
+      content: "";
+      box-shadow:
+        0 0 0 70px rgba(234, 214, 166, 0.025),
+        0 0 0 140px rgba(234, 214, 166, 0.018);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      max-width: 900px;
+    }
+
+    .hero .eyebrow {
+      color: var(--gold-light);
+    }
+
+    .hero h1 {
+      max-width: 880px;
+      margin-bottom: 24px;
+      color: var(--white);
+      font-weight: 500;
+    }
+
+    .hero h1 em {
+      color: var(--gold-light);
+      font-weight: 500;
+    }
+
+    .hero-lead {
+      max-width: 660px;
+      margin-bottom: 34px;
+      color: rgba(255, 255, 255, 0.75);
+      font-size: clamp(1.04rem, 1.7vw, 1.28rem);
+      line-height: 1.8;
+    }
+
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 42px;
+    }
+
+    .trust-chip {
+      display: inline-flex;
+      min-height: 38px;
+      align-items: center;
+      gap: 9px;
+      padding: 0 15px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      color: rgba(255, 255, 255, 0.78);
+      background: rgba(255, 255, 255, 0.055);
+      font-size: 0.72rem;
+      font-weight: 650;
+      letter-spacing: 0.06em;
+      backdrop-filter: blur(12px);
+    }
+
+    .trust-chip::before {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      content: "";
+      background: var(--gold-light);
+      box-shadow: 0 0 15px rgba(234, 214, 166, 0.55);
+    }
+
+    .hero-controls {
+      position: absolute;
+      z-index: 4;
+      right: max(20px, calc((100vw - var(--container)) / 2));
+      bottom: clamp(75px, 8vw, 115px);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-dot {
+      width: 31px;
+      height: 3px;
+      padding: 0;
+      cursor: pointer;
+      background: rgba(255, 255, 255, 0.30);
+      transition: width 220ms ease, background 220ms ease;
+    }
+
+    .hero-dot.active {
+      width: 55px;
+      background: var(--gold-light);
+    }
+
+    .scroll-cue {
+      position: absolute;
+      z-index: 4;
+      bottom: 27px;
+      left: 50%;
+      display: grid;
+      justify-items: center;
+      gap: 7px;
+      color: rgba(255, 255, 255, 0.55);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      transform: translateX(-50%);
+    }
+
+    .scroll-cue::after {
+      width: 1px;
+      height: 27px;
+      content: "";
+      background: linear-gradient(var(--gold-light), transparent);
+      animation: scrollLine 1.8s ease-in-out infinite;
+    }
+
+    @keyframes scrollLine {
+      0%, 100% { transform: scaleY(0.35); transform-origin: top; opacity: 0.45; }
+      50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+    }
+
+    /* =========================================================
+       4. INTRO STRIP
+    ========================================================= */
+    .intro-strip {
+      position: relative;
+      z-index: 6;
+      margin-top: -1px;
+      color: var(--ink);
+      background: var(--cream);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-right: 1px solid rgba(16, 38, 31, 0.1);
+      border-left: 1px solid rgba(16, 38, 31, 0.1);
+    }
+
+    .intro-stat {
+      min-height: 170px;
+      padding: 35px clamp(18px, 3vw, 38px);
+      border-right: 1px solid rgba(16, 38, 31, 0.1);
+    }
+
+    .intro-stat:last-child {
+      border-right: 0;
+    }
+
+    .intro-stat strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: clamp(2rem, 3vw, 3.2rem);
+      font-weight: 600;
+      line-height: 1;
+    }
+
+    .intro-stat span {
+      color: #6c756f;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    /* =========================================================
+       5. ABOUT
+    ========================================================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+      gap: clamp(55px, 8vw, 105px);
+      align-items: center;
+    }
+
+    .about-copy h2 {
+      margin-bottom: 28px;
+    }
+
+    .about-copy > p {
+      color: var(--muted);
+      font-size: clamp(1rem, 1.35vw, 1.13rem);
+    }
+
+    .about-copy .signature-line {
+      max-width: 570px;
+      margin-top: 30px;
+      padding: 23px 0 0 24px;
+      border-top: 1px solid var(--line);
+      border-left: 2px solid var(--gold);
+      color: var(--ink-soft);
+      font-family: var(--serif);
+      font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+      font-style: italic;
+      line-height: 1.3;
+    }
+
+    .about-features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 40px;
+    }
+
+    .mini-feature {
+      padding: 24px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .mini-feature b {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 600;
+    }
+
+    .mini-feature span {
+      color: var(--muted);
+      font-size: 0.78rem;
+      line-height: 1.55;
+    }
+
+    .about-collage {
+      position: relative;
+      min-height: 690px;
+    }
+
+    .about-image {
+      position: absolute;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+    }
+
+    .about-image img {
+      height: 100%;
+    }
+
+    .about-image.primary {
+      top: 0;
+      right: 0;
+      width: 77%;
+      height: 75%;
+    }
+
+    .about-image.secondary {
+      bottom: 0;
+      left: 0;
+      width: 52%;
+      height: 46%;
+      border: 9px solid var(--ivory);
+    }
+
+    .about-seal {
+      position: absolute;
+      z-index: 3;
+      right: 6%;
+      bottom: 10%;
+      display: grid;
+      width: 145px;
+      height: 145px;
+      place-items: center;
+      border: 1px solid rgba(216, 188, 130, 0.55);
+      border-radius: 50%;
+      color: var(--gold-light);
+      background: var(--ink);
+      box-shadow: 0 20px 45px rgba(7, 21, 16, 0.25);
+      text-align: center;
+    }
+
+    .about-seal span {
+      width: 95px;
+      font-family: var(--serif);
+      font-size: 1.08rem;
+      line-height: 1.2;
+    }
+
+    /* =========================================================
+       6. EXPERIENCE
+    ========================================================= */
+    .experience {
+      overflow: hidden;
+      color: rgba(255, 255, 255, 0.74);
+      background:
+        radial-gradient(circle at 14% 12%, rgba(216, 188, 130, 0.18), transparent 25rem),
+        radial-gradient(circle at 86% 76%, rgba(216, 188, 130, 0.10), transparent 24rem),
+        var(--ink-deep);
+    }
+
+    .experience::before {
+      position: absolute;
+      top: 0;
+      right: 7%;
+      width: 1px;
+      height: 100%;
+      content: "";
+      background: linear-gradient(transparent, rgba(234, 214, 166, 0.25), transparent);
+    }
+
+    .experience .section-heading h2 {
+      color: var(--white);
+    }
+
+    .experience .section-heading p {
+      color: rgba(255, 255, 255, 0.62);
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .experience-card {
+      position: relative;
+      min-height: 345px;
+      overflow: hidden;
+      padding: 38px 30px;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: var(--radius-md);
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025));
+      backdrop-filter: blur(14px);
+      transition:
+        transform 260ms ease,
+        border-color 260ms ease,
+        background 260ms ease;
+    }
+
+    .experience-card:hover {
+      border-color: rgba(234, 214, 166, 0.38);
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.04));
+      transform: translateY(-8px);
+    }
+
+    .experience-number {
+      display: inline-grid;
+      width: 50px;
+      height: 50px;
+      margin-bottom: 72px;
+      place-items: center;
+      border: 1px solid rgba(234, 214, 166, 0.33);
+      border-radius: 50%;
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 1.4rem;
+    }
+
+    .experience-card h3 {
+      margin-bottom: 15px;
+      color: var(--white);
+      font-size: 2rem;
+    }
+
+    .experience-card p {
+      margin-bottom: 0;
+      color: rgba(255, 255, 255, 0.58);
+      font-size: 0.9rem;
+    }
+
+    /* =========================================================
+       7. SERVICES
+    ========================================================= */
+    .services {
+      background:
+        linear-gradient(180deg, var(--ivory), #f4eee3 68%, var(--ivory));
+    }
+
+    .service-shell {
+      overflow: hidden;
+      border: 1px solid rgba(16, 38, 31, 0.12);
+      border-radius: var(--radius-lg);
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: var(--shadow);
+    }
+
+    .service-main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(420px, 0.88fr);
+    }
+
+    .carousel {
+      position: relative;
+      min-height: 640px;
+      overflow: hidden;
+      background: #b6b0a7;
+    }
+
+    .carousel-track,
+    .carousel-slide {
+      position: absolute;
+      inset: 0;
+    }
+
+    .carousel-slide {
+      opacity: 0;
+      transition: opacity 850ms ease;
+    }
+
+    .carousel-slide.active {
+      opacity: 1;
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 100%;
+    }
+
+    .carousel::after {
+      position: absolute;
+      inset: 0;
+      content: "";
+      pointer-events: none;
+      background:
+        linear-gradient(0deg, rgba(7, 21, 16, 0.52), transparent 42%),
+        linear-gradient(90deg, rgba(7, 21, 16, 0.17), transparent 35%);
+    }
+
+    .carousel-caption {
+      position: absolute;
+      z-index: 3;
+      right: 28px;
+      bottom: 28px;
+      left: 28px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--white);
+    }
+
+    .carousel-caption span {
+      display: block;
+      color: var(--gold-light);
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .carousel-caption strong {
+      display: block;
+      margin-top: 5px;
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 2.8vw, 2.45rem);
+      font-weight: 500;
+      line-height: 1.05;
+    }
+
+    .carousel-nav {
+      display: flex;
+      gap: 8px;
+    }
+
+    .carousel-button {
+      display: grid;
+      width: 45px;
+      height: 45px;
+      cursor: pointer;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      border-radius: 50%;
+      color: var(--white);
+      background: rgba(7, 21, 16, 0.35);
+      backdrop-filter: blur(10px);
+      transition: background 200ms ease, border-color 200ms ease;
+    }
+
+    .carousel-button:hover {
+      border-color: var(--gold-light);
+      background: var(--gold);
+    }
+
+    .carousel-button svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .carousel-dots {
+      position: absolute;
+      z-index: 4;
+      top: 25px;
+      left: 25px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .carousel-dot {
+      width: 9px;
+      height: 9px;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 50%;
+      cursor: pointer;
+      background: transparent;
+    }
+
+    .carousel-dot.active {
+      border-color: var(--gold-light);
+      background: var(--gold-light);
+    }
+
+    .service-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(40px, 5.5vw, 74px);
+    }
+
+    .service-content h3 {
+      margin-bottom: 18px;
+      font-size: clamp(2.6rem, 4vw, 4.3rem);
+    }
+
+    .service-intro {
+      margin-bottom: 30px;
+      color: var(--muted);
+    }
+
+    .service-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      margin-bottom: 34px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .detail-block span {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--gold);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .detail-block p {
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+      line-height: 1.65;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 11px;
+      margin-bottom: 30px;
+    }
+
+    .price-option {
+      display: flex;
+      min-height: 76px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 17px 20px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: rgba(248, 244, 235, 0.65);
+      transition: border-color 200ms ease, background 200ms ease;
+    }
+
+    .price-option:hover {
+      border-color: rgba(184, 147, 79, 0.55);
+      background: var(--white);
+    }
+
+    .price-option span {
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .price-option strong {
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 1.85rem;
+      font-weight: 600;
+    }
+
+    .enhancements {
+      display: grid;
+      grid-template-columns: 0.72fr 1.28fr;
+      gap: clamp(35px, 6vw, 82px);
+      padding: clamp(42px, 6vw, 75px);
+      border-top: 1px solid var(--line);
+      background:
+        radial-gradient(circle at 12% 16%, rgba(216, 188, 130, 0.16), transparent 18rem),
+        rgba(239, 231, 216, 0.62);
+    }
+
+    .enhancement-copy h3 {
+      margin-bottom: 18px;
+    }
+
+    .enhancement-copy p {
+      color: var(--muted);
+    }
+
+    .enhancement-note {
+      margin-top: 26px;
+      padding: 18px 20px;
+      border-left: 2px solid var(--gold);
+      color: var(--ink-soft);
+      background: rgba(255, 255, 255, 0.55);
+      font-size: 0.83rem;
+    }
+
+    .enhancement-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .enhancement-item {
+      display: flex;
+      min-height: 82px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 19px 21px;
+      border: 1px solid rgba(16, 38, 31, 0.12);
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.58);
+    }
+
+    .enhancement-item span {
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+      font-weight: 650;
+    }
+
+    .enhancement-item strong {
+      color: var(--gold);
+      font-family: var(--serif);
+      font-size: 1.65rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* =========================================================
+       8. GALLERY
+    ========================================================= */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr 0.85fr;
+      grid-template-rows: 300px 260px;
+      gap: 16px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      background: #bfb8ad;
+    }
+
+    .gallery-item:first-child {
+      grid-row: 1 / 3;
+    }
+
+    .gallery-item:nth-child(4) {
+      grid-column: 2 / 4;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      transition: transform 900ms cubic-bezier(.2, .7, .2, 1);
+    }
+
+    .gallery-item::after {
+      position: absolute;
+      inset: 0;
+      content: "";
+      background: linear-gradient(0deg, rgba(7, 21, 16, 0.46), transparent 52%);
+      opacity: 0.8;
+      transition: opacity 350ms ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.055);
+    }
+
+    .gallery-item:hover::after {
+      opacity: 1;
+    }
+
+    .gallery-label {
+      position: absolute;
+      z-index: 2;
+      bottom: 21px;
+      left: 23px;
+      color: var(--white);
+    }
+
+    .gallery-label small {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--gold-light);
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .gallery-label strong {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      font-weight: 500;
+    }
+
+    /* =========================================================
+       9. BOOKING
+    ========================================================= */
+    .booking {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 86% 14%, rgba(216, 188, 130, 0.17), transparent 25rem),
+        var(--ink);
+    }
+
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 0.82fr 1.18fr;
+      gap: clamp(45px, 7vw, 90px);
+      align-items: center;
+    }
+
+    .booking-copy {
+      color: rgba(255, 255, 255, 0.66);
+    }
+
+    .booking-copy h2 {
+      color: var(--white);
+    }
+
+    .booking-copy .eyebrow {
+      color: var(--gold-light);
+    }
+
+    .booking-copy > p {
+      max-width: 500px;
+      margin-bottom: 32px;
+    }
+
+    .booking-contact-list {
+      display: grid;
+      gap: 13px;
+      margin-top: 35px;
+    }
+
+    .booking-contact {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 0.9rem;
+    }
+
+    .booking-contact-icon {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      place-items: center;
+      border: 1px solid rgba(234, 214, 166, 0.28);
+      border-radius: 50%;
+      color: var(--gold-light);
+    }
+
+    .booking-contact-icon svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .booking-card {
+      padding: clamp(28px, 4vw, 48px);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: var(--radius-lg);
+      background: rgba(255, 255, 255, 0.075);
+      box-shadow: 0 35px 85px rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(18px);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .form-field {
+      display: grid;
+      gap: 8px;
+    }
+
+    .form-field.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-field label,
+    .fieldset-label {
+      color: rgba(255, 255, 255, 0.77);
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      min-height: 54px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 13px;
+      outline: none;
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.075);
+      transition: border-color 200ms ease, background 200ms ease;
+    }
+
+    .form-field input,
+    .form-field select {
+      padding: 0 16px;
+    }
+
+    .form-field textarea {
+      min-height: 115px;
+      padding: 14px 16px;
+      resize: vertical;
+    }
+
+    .form-field input::placeholder,
+    .form-field textarea::placeholder {
+      color: rgba(255, 255, 255, 0.34);
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      border-color: var(--gold-light);
+      background: rgba(255, 255, 255, 0.11);
+    }
+
+    .form-field select option {
+      color: var(--ink);
+      background: var(--white);
+    }
+
+    .enhancement-fieldset {
+      grid-column: 1 / -1;
+      margin: 3px 0 0;
+      padding: 0;
+      border: 0;
+    }
+
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .check-option {
+      position: relative;
+    }
+
+    .check-option input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .check-option label {
+      display: flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 9px;
+      padding: 10px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      color: rgba(255, 255, 255, 0.63);
+      cursor: pointer;
+      background: rgba(255, 255, 255, 0.045);
+      font-size: 0.69rem;
+      line-height: 1.35;
+      transition: border-color 200ms ease, background 200ms ease, color 200ms ease;
+    }
+
+    .check-option label b {
+      color: var(--gold-light);
+      font-size: 0.75rem;
+      white-space: nowrap;
+    }
+
+    .check-option input:checked + label {
+      border-color: var(--gold-light);
+      color: var(--white);
+      background: rgba(216, 188, 130, 0.16);
+    }
+
+    .form-footer {
+      display: flex;
+      margin-top: 22px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .form-note {
+      max-width: 330px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.45);
+      font-size: 0.7rem;
+      line-height: 1.55;
+    }
+
+    .form-message {
+      display: none;
+      margin-top: 20px;
+      padding: 16px 18px;
+      border: 1px solid rgba(234, 214, 166, 0.35);
+      border-radius: 13px;
+      color: var(--gold-light);
+      background: rgba(216, 188, 130, 0.1);
+      font-size: 0.84rem;
+    }
+
+    .form-message.show {
+      display: block;
+    }
+
+    /* =========================================================
+       10. REVIEWS
+    ========================================================= */
+    .reviews {
+      overflow: hidden;
+      background: var(--cream);
+    }
+
+    .review-note {
+      margin: -45px auto 46px;
+      color: #7d827e;
+      font-size: 0.72rem;
+      text-align: center;
+    }
+
+    .review-row {
+      display: flex;
+      overflow: hidden;
+      margin-bottom: 18px;
+      mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    }
+
+    .review-track {
+      display: flex;
+      width: max-content;
+      gap: 18px;
+      animation: marqueeLeft 42s linear infinite;
+      will-change: transform;
+    }
+
+    .review-row.reverse .review-track {
+      animation-name: marqueeRight;
+      animation-duration: 46s;
+    }
+
+    .review-row:hover .review-track {
+      animation-play-state: paused;
+    }
+
+    .review-card {
+      width: min(420px, 82vw);
+      min-height: 205px;
+      flex: 0 0 auto;
+      padding: 29px 30px;
+      border: 1px solid rgba(16, 38, 31, 0.1);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.68);
+      box-shadow: 0 13px 35px rgba(7, 21, 16, 0.055);
+    }
+
+    .review-quote {
+      margin-bottom: 12px;
+      color: var(--gold);
+      font-family: var(--serif);
+      font-size: 2.7rem;
+      line-height: 0.7;
+    }
+
+    .review-card p {
+      margin-bottom: 20px;
+      color: var(--ink-soft);
+      font-family: var(--serif);
+      font-size: 1.18rem;
+      line-height: 1.45;
+    }
+
+    .review-card span {
+      color: var(--muted);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    @keyframes marqueeLeft {
+      to { transform: translateX(calc(-50% - 9px)); }
+    }
+
+    @keyframes marqueeRight {
+      from { transform: translateX(calc(-50% - 9px)); }
+      to { transform: translateX(0); }
+    }
+
+    /* =========================================================
+       11. FAQ
+    ========================================================= */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 0.7fr 1.3fr;
+      gap: clamp(45px, 8vw, 105px);
+      align-items: start;
+    }
+
+    .faq-intro {
+      position: sticky;
+      top: 125px;
+    }
+
+    .faq-intro h2 {
+      margin-bottom: 22px;
+    }
+
+    .faq-intro p {
+      color: var(--muted);
+    }
+
+    .accordion {
+      border-top: 1px solid var(--line);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .accordion-button {
+      display: flex;
+      width: 100%;
+      min-height: 92px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      padding: 22px 0;
+      color: var(--ink);
+      cursor: pointer;
+      background: transparent;
+      text-align: left;
+    }
+
+    .accordion-button span:first-child {
+      font-family: var(--serif);
+      font-size: clamp(1.45rem, 2.3vw, 2rem);
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .accordion-icon {
+      position: relative;
+      width: 36px;
+      height: 36px;
+      flex: 0 0 auto;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+    }
+
+    .accordion-icon::before,
+    .accordion-icon::after {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 12px;
+      height: 1px;
+      content: "";
+      background: var(--ink);
+      transform: translate(-50%, -50%);
+      transition: transform 220ms ease;
+    }
+
+    .accordion-icon::after {
+      transform: translate(-50%, -50%) rotate(90deg);
+    }
+
+    .accordion-button[aria-expanded="true"] .accordion-icon {
+      border-color: var(--gold);
+      background: var(--gold);
+    }
+
+    .accordion-button[aria-expanded="true"] .accordion-icon::before,
+    .accordion-button[aria-expanded="true"] .accordion-icon::after {
+      background: var(--white);
+    }
+
+    .accordion-button[aria-expanded="true"] .accordion-icon::after {
+      transform: translate(-50%, -50%) rotate(0);
+    }
+
+    .accordion-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 350ms ease;
+    }
+
+    .accordion-panel > div {
+      overflow: hidden;
+    }
+
+    .accordion-panel p {
+      max-width: 700px;
+      margin: 0;
+      padding: 0 48px 28px 0;
+      color: var(--muted);
+    }
+
+    .accordion-panel.open {
+      grid-template-rows: 1fr;
+    }
+
+    /* =========================================================
+       12. CONTACT & MAP
+    ========================================================= */
+    .contact {
+      padding-bottom: 0;
+      background: var(--ivory);
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 0.72fr 1.28fr;
+      min-height: 650px;
+      overflow: hidden;
+      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+      background: var(--ink);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(45px, 6vw, 80px);
+      color: rgba(255, 255, 255, 0.68);
+      background:
+        radial-gradient(circle at 20% 18%, rgba(216, 188, 130, 0.18), transparent 20rem),
+        var(--ink);
+    }
+
+    .contact-panel h2 {
+      color: var(--white);
+    }
+
+    .contact-panel .eyebrow {
+      color: var(--gold-light);
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 0;
+      margin: 20px 0 34px;
+      border-top: 1px solid rgba(255, 255, 255, 0.11);
+    }
+
+    .contact-item {
+      display: grid;
+      grid-template-columns: 105px 1fr;
+      gap: 20px;
+      padding: 21px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.11);
+    }
+
+    .contact-item dt {
+      color: var(--gold-light);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .contact-item dd {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 0.88rem;
+    }
+
+    .contact-map {
+      min-height: 650px;
+      background: #c5c1b9;
+    }
+
+    .contact-map iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 650px;
+      border: 0;
+      filter: saturate(0.65) contrast(0.96);
+    }
+
+    /* =========================================================
+       13. FOOTER
+    ========================================================= */
+    .footer {
+      padding: 62px 0 28px;
+      color: rgba(255, 255, 255, 0.6);
+      background: var(--ink-deep);
+    }
+
+    .footer-main {
+      display: grid;
+      grid-template-columns: 1.4fr 0.6fr 0.75fr;
+      gap: 55px;
+      padding-bottom: 45px;
+    }
+
+    .footer-brand .brand {
+      margin-bottom: 23px;
+    }
+
+    .footer-brand p {
+      max-width: 460px;
+      margin-bottom: 0;
+      font-size: 0.86rem;
+    }
+
+    .footer h3 {
+      margin-bottom: 19px;
+      color: var(--gold-light);
+      font-family: var(--sans);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 9px;
+    }
+
+    .footer-links a {
+      width: fit-content;
+      font-size: 0.82rem;
+      transition: color 200ms ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .footer-bottom {
+      display: flex;
+      padding-top: 25px;
+      border-top: 1px solid rgba(255, 255, 255, 0.09);
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      color: rgba(255, 255, 255, 0.38);
+      font-size: 0.69rem;
+    }
+
+    .mobile-call {
+      position: fixed;
+      z-index: 950;
+      right: 16px;
+      bottom: 16px;
+      display: none;
+      width: 57px;
+      height: 57px;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      border-radius: 50%;
+      color: var(--ink);
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      box-shadow: 0 16px 40px rgba(7, 21, 16, 0.3);
+    }
+
+    .mobile-call svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    /* =========================================================
+       14. RESPONSIVE
+    ========================================================= */
+    @media (max-width: 1100px) {
+      .nav-links {
+        gap: 17px;
+      }
+
+      .nav-links a {
+        font-size: 0.66rem;
+      }
+
+      .experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .service-main {
+        grid-template-columns: 1fr;
+      }
+
+      .carousel {
+        min-height: 560px;
+      }
+
+      .enhancements {
+        grid-template-columns: 1fr;
+      }
+
+      .booking-grid,
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .booking-copy {
+        max-width: 700px;
+      }
+
+      .contact-map,
+      .contact-map iframe {
+        min-height: 480px;
+      }
+
+      .footer-main {
+        grid-template-columns: 1fr 0.5fr 0.7fr;
+      }
+    }
+
+    @media (max-width: 900px) {
+      :root {
+        --nav-height: 74px;
+      }
+
+      .menu-toggle {
+        display: grid;
+      }
+
+      .nav-links {
+        position: fixed;
+        z-index: 999;
+        top: var(--nav-height);
+        right: 14px;
+        left: 14px;
+        display: grid;
+        max-height: 0;
+        overflow: hidden;
+        gap: 0;
+        border: 1px solid rgba(255, 255, 255, 0.11);
+        border-radius: 22px;
+        background: rgba(7, 21, 16, 0.97);
+        box-shadow: 0 25px 65px rgba(0, 0, 0, 0.28);
+        opacity: 0;
+        pointer-events: none;
+        backdrop-filter: blur(18px);
+        transform: translateY(-12px);
+        transition:
+          max-height 350ms ease,
+          opacity 250ms ease,
+          transform 250ms ease;
+      }
+
+      .nav-links.open {
+        max-height: 650px;
+        padding: 12px;
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .nav-links a {
+        display: flex;
+        min-height: 50px;
+        align-items: center;
+        padding: 0 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+        font-size: 0.72rem;
+      }
+
+      .nav-links a::after {
+        display: none;
+      }
+
+      .nav-links .nav-book {
+        margin-top: 9px;
+        justify-content: center;
+        border-bottom: 1px solid rgba(234, 214, 166, 0.52);
+      }
+
+      .hero {
+        min-height: 920px;
+      }
+
+      .hero-controls {
+        right: 20px;
+        bottom: 35px;
+      }
+
+      .scroll-cue {
+        display: none;
+      }
+
+      .intro-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .intro-stat:nth-child(2) {
+        border-right: 0;
+      }
+
+      .intro-stat:nth-child(-n + 2) {
+        border-bottom: 1px solid rgba(16, 38, 31, 0.1);
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-copy {
+        max-width: 730px;
+      }
+
+      .about-collage {
+        min-height: 620px;
+      }
+
+      .faq-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .faq-intro {
+        position: static;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 380px 260px 260px;
+      }
+
+      .gallery-item:first-child {
+        grid-column: 1 / 3;
+        grid-row: auto;
+      }
+
+      .gallery-item:nth-child(4) {
+        grid-column: 1 / 3;
+      }
+
+      .footer-main {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-brand {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        width: min(calc(100% - 28px), var(--container));
+      }
+
+      .section {
+        padding: 82px 0;
+      }
+
+      .brand-copy strong {
+        font-size: 1.05rem;
+      }
+
+      .brand-copy small {
+        display: none;
+      }
+
+      .hero {
+        min-height: 850px;
+        padding-bottom: 85px;
+      }
+
+      .hero-overlay {
+        background:
+          linear-gradient(90deg, rgba(4, 15, 11, 0.87), rgba(4, 15, 11, 0.38)),
+          linear-gradient(0deg, rgba(4, 15, 11, 0.88), transparent 66%);
+      }
+
+      .hero h1 {
+        font-size: clamp(3.45rem, 16vw, 5.2rem);
+      }
+
+      .hero-lead {
+        font-size: 1rem;
+      }
+
+      .hero-trust {
+        gap: 7px;
+        margin-top: 31px;
+      }
+
+      .trust-chip {
+        min-height: 34px;
+        padding: 0 11px;
+        font-size: 0.62rem;
+      }
+
+      .hero-controls {
+        right: auto;
+        bottom: 25px;
+        left: 14px;
+      }
+
+      .intro-stat {
+        min-height: 135px;
+        padding: 27px 18px;
+      }
+
+      .about-features {
+        grid-template-columns: 1fr;
+      }
+
+      .about-collage {
+        min-height: 470px;
+      }
+
+      .about-image.primary {
+        width: 88%;
+        height: 73%;
+      }
+
+      .about-image.secondary {
+        width: 58%;
+        height: 45%;
+        border-width: 6px;
+      }
+
+      .about-seal {
+        right: 1%;
+        bottom: 7%;
+        width: 112px;
+        height: 112px;
+      }
+
+      .about-seal span {
+        width: 76px;
+        font-size: 0.9rem;
+      }
+
+      .experience-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .experience-card {
+        min-height: 295px;
+      }
+
+      .experience-number {
+        margin-bottom: 45px;
+      }
+
+      .service-shell {
+        border-radius: 25px;
+      }
+
+      .carousel {
+        min-height: 430px;
+      }
+
+      .carousel-caption {
+        right: 16px;
+        bottom: 17px;
+        left: 16px;
+      }
+
+      .carousel-caption strong {
+        font-size: 1.65rem;
+      }
+
+      .carousel-button {
+        width: 41px;
+        height: 41px;
+      }
+
+      .service-content {
+        padding: 35px 22px 40px;
+      }
+
+      .service-details,
+      .pricing-grid,
+      .enhancement-list {
+        grid-template-columns: 1fr;
+      }
+
+      .enhancements {
+        padding: 38px 22px;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, 310px);
+      }
+
+      .gallery-item:first-child,
+      .gallery-item:nth-child(4) {
+        grid-column: auto;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-field.full,
+      .enhancement-fieldset {
+        grid-column: auto;
+      }
+
+      .check-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .form-footer {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .form-footer .btn {
+        width: 100%;
+      }
+
+      .review-card {
+        min-height: 220px;
+        padding: 27px 23px;
+      }
+
+      .contact-layout {
+        border-radius: 25px 25px 0 0;
+      }
+
+      .contact-panel {
+        padding: 48px 24px;
+      }
+
+      .contact-item {
+        grid-template-columns: 1fr;
+        gap: 7px;
+      }
+
+      .contact-map,
+      .contact-map iframe {
+        min-height: 410px;
+      }
+
+      .footer-main {
+        grid-template-columns: 1fr;
+        gap: 38px;
+      }
+
+      .footer-brand {
+        grid-column: auto;
+      }
+
+      .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .mobile-call {
+        display: grid;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .hero h1 {
+        font-size: 3.25rem;
+      }
+
+      .button-row {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .button-row .btn {
+        width: 100%;
+      }
+
+      .intro-stat span {
+        font-size: 0.62rem;
+      }
+
+      .check-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .carousel {
+        min-height: 390px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- =======================================================
+       HEADER
+  ======================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Serenity Therapy Massage home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-copy">
+          <strong>Serenity Therapy Massage</strong>
+          <small>Riverside, California</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="navLinks"
+        aria-expanded="false"
+      >
+        <span aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-book" href="#booking">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+    <section class="hero" id="home" aria-label="Serenity Therapy Massage welcome">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-slide active">
+          <img
+            src="https://i.pinimg.com/1200x/dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e.jpg"
+            alt=""
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-slide">
+          <img
+            src="https://i.pinimg.com/736x/f6/33/48/f6334826491861572c8e532a6a099cdc.jpg"
+            alt=""
+          />
+        </div>
+        <div class="hero-slide">
+          <img
+            src="https://i.pinimg.com/736x/97/dc/96/97dc9699bc6c850ecd8776eaee3b7898.jpg"
+            alt=""
+          />
+        </div>
+        <div class="hero-slide">
+          <img
+            src="https://i.pinimg.com/736x/e6/0b/e7/e60be71086090d2d3f2737b2291242a9.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <span class="eyebrow">A quieter pause in Riverside</span>
+        <h1>
+          Space to breathe.<br />
+          Time to feel <em>restored.</em>
+        </h1>
+        <p class="hero-lead">
+          Step away from the pace of the day and settle into a calm,
+          private atmosphere created for unhurried full body massage
+          and genuine relaxation.
+        </p>
+
+        <div class="button-row">
+          <a class="btn btn-primary" href="#booking">
+            Book Now
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+
+          <a class="btn btn-outline-light" href="#services">
+            View Massage Menu
+          </a>
+        </div>
+
+        <div class="hero-trust" aria-label="Experience highlights">
+          <span class="trust-chip">Quiet Setting</span>
+          <span class="trust-chip">Private Atmosphere</span>
+          <span class="trust-chip">Thoughtful Details</span>
+          <span class="trust-chip">Easy Phone Booking</span>
+        </div>
+      </div>
+
+      <div class="hero-controls" aria-label="Hero image controls">
+        <button class="hero-dot active" type="button" aria-label="Show hero image 1"></button>
+        <button class="hero-dot" type="button" aria-label="Show hero image 2"></button>
+        <button class="hero-dot" type="button" aria-label="Show hero image 3"></button>
+        <button class="hero-dot" type="button" aria-label="Show hero image 4"></button>
+      </div>
+
+      <span class="scroll-cue" aria-hidden="true">Explore</span>
+    </section>
+
+    <!-- =====================================================
+         FACT STRIP
+    ====================================================== -->
+    <section class="intro-strip" aria-label="Massage menu highlights">
+      <div class="container intro-grid">
+        <div class="intro-stat">
+          <strong>4</strong>
+          <span>Session lengths</span>
+        </div>
+        <div class="intro-stat">
+          <strong>$40</strong>
+          <span>30-minute massage</span>
+        </div>
+        <div class="intro-stat">
+          <strong>9–9</strong>
+          <span>Appointment hours</span>
+        </div>
+        <div class="intro-stat">
+          <strong>6</strong>
+          <span>Optional enhancements</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ABOUT
+    ====================================================== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow">About Serenity</span>
+          <h2>A calm retreat for everyday renewal.</h2>
+
+          <p>
+            Serenity Therapy Massage is designed as a quiet pause from
+            busy schedules, long days, and the constant noise of daily life.
+            The atmosphere is warm, private, and intentionally uncluttered,
+            allowing each visit to feel comfortable from arrival to finish.
+          </p>
+
+          <p>
+            Clean surroundings, soft lighting, a respectful service flow,
+            and simple booking create an experience centered on rest.
+            Every detail supports one purpose: helping you slow down and
+            enjoy a more peaceful moment.
+          </p>
+
+          <p class="signature-line">
+            “A gentle transition from the outside world into a quieter state.”
+          </p>
+
+          <div class="about-features">
+            <article class="mini-feature">
+              <b>Quiet</b>
+              <span>A calm setting with fewer distractions.</span>
+            </article>
+
+            <article class="mini-feature">
+              <b>Private</b>
+              <span>A more personal and comfortable atmosphere.</span>
+            </article>
+
+            <article class="mini-feature">
+              <b>Clean</b>
+              <span>Thoughtful presentation and orderly surroundings.</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="about-collage reveal">
+          <figure class="about-image primary">
+            <img
+              src="https://i.pinimg.com/736x/4c/2b/cb/4c2bcb39fbc7189277e8e505c2e1bc8f.jpg"
+              alt="Calm full body massage setting"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="about-image secondary">
+            <img
+              src="https://i.pinimg.com/736x/c0/e8/3f/c0e83fc3058518c785d6cfe1b15da601.jpg"
+              alt="Relaxing body massage detail"
+              loading="lazy"
+            />
+          </figure>
+
+          <div class="about-seal" aria-hidden="true">
+            <span>Quiet care in Riverside</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         EXPERIENCE
+    ====================================================== -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">The Serenity Experience</span>
+          <h2>A considered rhythm from arrival to finish.</h2>
+          <p>
+            A comfortable visit is shaped by more than the session itself.
+            Serenity focuses on simplicity, privacy, clean surroundings,
+            and an unhurried sense of calm.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card reveal">
+            <span class="experience-number">01</span>
+            <h3>Calm Arrival</h3>
+            <p>
+              Leave the pace of the day at the door and transition into a
+              softer, quieter setting before your session begins.
+            </p>
+          </article>
+
+          <article class="experience-card reveal">
+            <span class="experience-number">02</span>
+            <h3>Private Space</h3>
+            <p>
+              A discreet environment supports comfort, personal space,
+              and a more settled massage experience.
+            </p>
+          </article>
+
+          <article class="experience-card reveal">
+            <span class="experience-number">03</span>
+            <h3>Mindful Details</h3>
+            <p>
+              Warm tones, clean presentation, and simple service choices
+              keep the experience clear and relaxing.
+            </p>
+          </article>
+
+          <article class="experience-card reveal">
+            <span class="experience-number">04</span>
+            <h3>Restful Finish</h3>
+            <p>
+              Take a moment to gather yourself before returning to the day
+              feeling quieter, rested, and refreshed.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SERVICES & PRICING
+    ====================================================== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">Services &amp; Pricing</span>
+          <h2>Choose the time your body needs.</h2>
+          <p>
+            Full body massage is available in four session lengths.
+            Optional enhancements may be added according to your preference.
+          </p>
+        </div>
+
+        <div class="service-shell reveal">
+          <div class="service-main">
+            <div
+              class="carousel"
+              data-carousel
+              data-interval="4600"
+              aria-label="Full body massage image carousel"
+            >
+              <div class="carousel-track">
+                <div class="carousel-slide active">
+                  <img
+                    src="https://i.pinimg.com/1200x/dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e.jpg"
+                    alt="Full body massage in a calm treatment setting"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="carousel-slide">
+                  <img
+                    src="https://i.pinimg.com/736x/21/8f/4c/218f4cd988ca278667bd28ff54a577ff.jpg"
+                    alt="Relaxing full body massage detail"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="carousel-slide">
+                  <img
+                    src="https://i.pinimg.com/736x/86/47/ef/8647ef5b51553a8e57ca32e6b2ec74f0.jpg"
+                    alt="Focused body massage experience"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="carousel-slide">
+                  <img
+                    src="https://i.pinimg.com/736x/f6/33/48/f6334826491861572c8e532a6a099cdc.jpg"
+                    alt="Peaceful massage session"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="carousel-slide">
+                  <img
+                    src="https://i.pinimg.com/736x/e6/0b/e7/e60be71086090d2d3f2737b2291242a9.jpg"
+                    alt="Massage session in a restful atmosphere"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
+              <div class="carousel-dots" aria-label="Select massage image"></div>
+
+              <div class="carousel-caption">
+                <div>
+                  <span>Serenity Therapy Massage</span>
+                  <strong>Full Body Massage</strong>
+                </div>
+
+                <div class="carousel-nav">
+                  <button
+                    class="carousel-button carousel-prev"
+                    type="button"
+                    aria-label="Previous image"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+
+                  <button
+                    class="carousel-button carousel-next"
+                    type="button"
+                    aria-label="Next image"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <article class="service-content">
+              <span class="eyebrow">Massage Therapy</span>
+              <h3>Full Body Massage</h3>
+
+              <p class="service-intro">
+                An unhurried full-body experience created for general
+                fatigue, everyday tension, and guests who simply want
+                uninterrupted time to relax.
+              </p>
+
+              <div class="service-details">
+                <div class="detail-block">
+                  <span>Well suited for</span>
+                  <p>
+                    Long workdays, time on your feet, travel fatigue,
+                    or a quiet personal reset.
+                  </p>
+                </div>
+
+                <div class="detail-block">
+                  <span>Experience</span>
+                  <p>
+                    A comfortable pace focused on relaxation,
+                    ease, and whole-body calm.
+                  </p>
+                </div>
+              </div>
+
+              <div class="pricing-grid" aria-label="Full body massage prices">
+                <div class="price-option">
+                  <span>30 minutes</span>
+                  <strong>$40</strong>
+                </div>
+
+                <div class="price-option">
+                  <span>60 minutes</span>
+                  <strong>$60</strong>
+                </div>
+
+                <div class="price-option">
+                  <span>90 minutes</span>
+                  <strong>$90</strong>
+                </div>
+
+                <div class="price-option">
+                  <span>120 minutes</span>
+                  <strong>$120</strong>
+                </div>
+              </div>
+
+              <div class="button-row">
+                <a class="btn btn-primary" href="#booking">Reserve Your Time</a>
+                <a class="btn btn-outline-dark" href="tel:+19512186355">
+                  Call 951-218-6355
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="enhancements">
+            <div class="enhancement-copy">
+              <span class="eyebrow">Optional Additions</span>
+              <h3>Personalize your visit.</h3>
+              <p>
+                Select an enhancement when making your request.
+                Availability can be confirmed by phone.
+              </p>
+
+              <div class="enhancement-note">
+                Tips are not included in the listed menu prices.
+              </div>
+            </div>
+
+            <div class="enhancement-list" aria-label="Massage enhancements">
+              <div class="enhancement-item">
+                <span>Hot Stone</span>
+                <strong>$8</strong>
+              </div>
+
+              <div class="enhancement-item">
+                <span>Facial Treatment</span>
+                <strong>$20</strong>
+              </div>
+
+              <div class="enhancement-item">
+                <span>Essential Oils</span>
+                <strong>$10</strong>
+              </div>
+
+              <div class="enhancement-item">
+                <span>Treatment Oils</span>
+                <strong>$10</strong>
+              </div>
+
+              <div class="enhancement-item">
+                <span>CBD Oils</span>
+                <strong>$20</strong>
+              </div>
+
+              <div class="enhancement-item">
+                <span>Cupping</span>
+                <strong>$20</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         GALLERY
+    ====================================================== -->
+    <section class="section" aria-labelledby="galleryTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Atmosphere</span>
+          <h2 id="galleryTitle">Small details. A softer pace.</h2>
+          <p>
+            A visual expression of the quiet, warmth, and comfortable
+            simplicity that shape the Serenity experience.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <img
+              src="https://i.pinimg.com/736x/97/dc/96/97dc9699bc6c850ecd8776eaee3b7898.jpg"
+              alt="Peaceful full body massage"
+              loading="lazy"
+            />
+            <figcaption class="gallery-label">
+              <small>Rest</small>
+              <strong>Unhurried quiet</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="https://i.pinimg.com/736x/21/8f/4c/218f4cd988ca278667bd28ff54a577ff.jpg"
+              alt="Full body massage detail"
+              loading="lazy"
+            />
+            <figcaption class="gallery-label">
+              <small>Comfort</small>
+              <strong>Thoughtful care</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="https://i.pinimg.com/1200x/84/cd/b7/84cdb7509c5bacdc80bdf1336985d900.jpg"
+              alt="Facial treatment enhancement"
+              loading="lazy"
+            />
+            <figcaption class="gallery-label">
+              <small>Optional addition</small>
+              <strong>Facial treatment</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="https://i.pinimg.com/736x/4c/2b/cb/4c2bcb39fbc7189277e8e505c2e1bc8f.jpg"
+              alt="Relaxing body massage atmosphere"
+              loading="lazy"
+            />
+            <figcaption class="gallery-label">
+              <small>Serenity</small>
+              <strong>A quiet moment for yourself</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         BOOKING
+    ====================================================== -->
+    <section class="section booking" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-copy reveal">
+          <span class="eyebrow">Booking Request</span>
+          <h2>Make room for a quieter day.</h2>
+          <p>
+            Choose your preferred massage length, date, and optional
+            additions. Please call to confirm appointment availability.
+          </p>
+
+          <div class="button-row">
+            <a class="btn btn-primary" href="tel:+19512186355">
+              Call to Book
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7.4 3.5l2.2-.5 1.7 4.2-1.8 1.2c.8 2 2.3 3.5 4.3 4.3l1.2-1.8 4.2 1.7-.5 2.2c-.3 1.4-1.6 2.4-3 2.3C9.2 16.6 4.1 11.5 3.9 5c-.1-1.4.9-2.7 2.3-3l1.2-.3z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="booking-contact-list">
+            <div class="booking-contact">
+              <span class="booking-contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z" stroke="currentColor" stroke-width="1.7"/>
+                  <circle cx="12" cy="9" r="2.2" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+              </span>
+              <span>1820 Columbia Ave Ste B4, Riverside, CA 92507</span>
+            </div>
+
+            <div class="booking-contact">
+              <span class="booking-contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span>Hours: 9:00 AM – 9:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking-card reveal" id="bookingForm">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="guestName">Name</label>
+              <input
+                id="guestName"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="Your name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="guestPhone">Phone</label>
+              <input
+                id="guestPhone"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                placeholder="Your phone number"
+                required
+              />
+            </div>
+
+            <div class="form-field full">
+              <label for="serviceChoice">Massage selection</label>
+              <select id="serviceChoice" name="service" required>
+                <option value="" selected disabled>Select a massage length</option>
+                <option value="Full Body Massage — 30 minutes — $40">
+                  Full Body Massage — 30 minutes — $40
+                </option>
+                <option value="Full Body Massage — 60 minutes — $60">
+                  Full Body Massage — 60 minutes — $60
+                </option>
+                <option value="Full Body Massage — 90 minutes — $90">
+                  Full Body Massage — 90 minutes — $90
+                </option>
+                <option value="Full Body Massage — 120 minutes — $120">
+                  Full Body Massage — 120 minutes — $120
+                </option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="preferredDate">Preferred date</label>
+              <input id="preferredDate" name="date" type="date" required />
+            </div>
+
+            <div class="form-field">
+              <label for="preferredTime">Preferred time</label>
+              <input
+                id="preferredTime"
+                name="time"
+                type="time"
+                min="09:00"
+                max="21:00"
+                required
+              />
+            </div>
+
+            <fieldset class="enhancement-fieldset">
+              <legend class="fieldset-label">Optional additions</legend>
+
+              <div class="check-grid">
+                <div class="check-option">
+                  <input id="hotStone" type="checkbox" name="enhancements" value="Hot Stone — $8" />
+                  <label for="hotStone"><span>Hot Stone</span><b>$8</b></label>
+                </div>
+
+                <div class="check-option">
+                  <input id="facial" type="checkbox" name="enhancements" value="Facial Treatment — $20" />
+                  <label for="facial"><span>Facial Treatment</span><b>$20</b></label>
+                </div>
+
+                <div class="check-option">
+                  <input id="essentialOils" type="checkbox" name="enhancements" value="Essential Oils — $10" />
+                  <label for="essentialOils"><span>Essential Oils</span><b>$10</b></label>
+                </div>
+
+                <div class="check-option">
+                  <input id="treatmentOils" type="checkbox" name="enhancements" value="Treatment Oils — $10" />
+                  <label for="treatmentOils"><span>Treatment Oils</span><b>$10</b></label>
+                </div>
+
+                <div class="check-option">
+                  <input id="cbdOils" type="checkbox" name="enhancements" value="CBD Oils — $20" />
+                  <label for="cbdOils"><span>CBD Oils</span><b>$20</b></label>
+                </div>
+
+                <div class="check-option">
+                  <input id="cupping" type="checkbox" name="enhancements" value="Cupping — $20" />
+                  <label for="cupping"><span>Cupping</span><b>$20</b></label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="form-field full">
+              <label for="bookingNotes">Notes</label>
+              <textarea
+                id="bookingNotes"
+                name="notes"
+                placeholder="Share any scheduling preferences or questions."
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <p class="form-note">
+              This form creates a booking request preview and does not
+              submit an appointment online. Please call to confirm.
+            </p>
+
+            <button class="btn btn-primary" type="submit">
+              Prepare Request
+            </button>
+          </div>
+
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         REVIEWS
+         Replace sample text with verified customer reviews
+         before publishing.
+    ====================================================== -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">Guest Experience</span>
+          <h2>The feeling guests remember.</h2>
+          <p>
+            Calm surroundings, simple booking, and uninterrupted time
+            to slow down.
+          </p>
+        </div>
+
+        <p class="review-note">
+          Sample review copy — replace with verified customer feedback before publishing.
+        </p>
+      </div>
+
+      <div class="review-row" aria-label="Sample guest reviews scrolling left">
+        <div class="review-track">
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>The atmosphere felt calm from the moment I arrived. Everything was simple, quiet, and comfortable.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>Booking by phone was easy, and the massage room felt private and peaceful.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>I appreciated how clean and uncluttered the space felt. It made it much easier to relax.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>The 60-minute option was a perfect pause after a long week. The pace felt unhurried.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>Warm lighting, a quiet setting, and a straightforward menu made the visit feel comfortable.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>The atmosphere felt calm from the moment I arrived. Everything was simple, quiet, and comfortable.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>Booking by phone was easy, and the massage room felt private and peaceful.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>I appreciated how clean and uncluttered the space felt. It made it much easier to relax.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>The 60-minute option was a perfect pause after a long week. The pace felt unhurried.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>Warm lighting, a quiet setting, and a straightforward menu made the visit feel comfortable.</p>
+            <span>Sample guest feedback</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="review-row reverse" aria-label="Sample guest reviews scrolling right">
+        <div class="review-track">
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>The Riverside location was convenient, and the check-in experience felt clear and welcoming.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>I liked having several session lengths to choose from without an overwhelming menu.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>The space felt discreet and restful. It was a welcome break from a very busy day.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>The appointment felt calm from beginning to end, with no sense of being rushed.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-quote" aria-hidden="true">“</div>
+            <p>Clear pricing and easy scheduling made the experience feel relaxed before I even arrived.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>The Riverside location was convenient, and the check-in experience felt clear and welcoming.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>I liked having several session lengths to choose from without an overwhelming menu.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>The space felt discreet and restful. It was a welcome break from a very busy day.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>The appointment felt calm from beginning to end, with no sense of being rushed.</p>
+            <span>Sample guest feedback</span>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-quote">“</div>
+            <p>Clear pricing and easy scheduling made the experience feel relaxed before I even arrived.</p>
+            <span>Sample guest feedback</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         FAQ
+    ====================================================== -->
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2>Before your visit.</h2>
+          <p>
+            A few simple notes to help you arrive feeling prepared.
+            Call the shop directly for current policies or visit-specific questions.
+          </p>
+
+          <a class="btn btn-outline-dark" href="tel:+19512186355">
+            Ask by Phone
+          </a>
+        </div>
+
+        <div class="accordion reveal">
+          <article class="accordion-item">
+            <h3>
+              <button
+                class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-1"
+              >
+                <span>How early should I arrive?</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+
+            <div class="accordion-panel" id="faq-panel-1">
+              <div>
+                <p>
+                  Arriving about 10 minutes early can give you time to settle in
+                  without feeling rushed. Please follow any arrival instructions
+                  provided when your appointment is confirmed.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <h3>
+              <button
+                class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+              >
+                <span>Can I get a massage if I have an injury?</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+
+            <div class="accordion-panel" id="faq-panel-2">
+              <div>
+                <p>
+                  Please consult a qualified healthcare professional when you
+                  have an injury, recent procedure, or medical concern. Share
+                  relevant limitations before your visit so the appointment can
+                  be discussed appropriately. Massage is not a substitute for
+                  medical diagnosis or treatment.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <h3>
+              <button
+                class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+              >
+                <span>What is your cancellation policy?</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+
+            <div class="accordion-panel" id="faq-panel-3">
+              <div>
+                <p>
+                  Please call as early as possible when you need to cancel or
+                  reschedule. Ask about the current cancellation policy when
+                  confirming your appointment.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <h3>
+              <button
+                class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+              >
+                <span>Is there parking available?</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+
+            <div class="accordion-panel" id="faq-panel-4">
+              <div>
+                <p>
+                  Please call ahead to confirm the most convenient parking
+                  option and the best way to locate Suite B4 before your visit.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CONTACT & LOCATION
+    ====================================================== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-layout reveal">
+          <div class="contact-panel">
+            <span class="eyebrow">Contact &amp; Location</span>
+            <h2>Visit Serenity in Riverside.</h2>
+
+            <dl class="contact-list">
+              <div class="contact-item">
+                <dt>Address</dt>
+                <dd>
+                  1820 Columbia Ave Ste B4<br />
+                  Riverside, CA 92507
+                </dd>
+              </div>
+
+              <div class="contact-item">
+                <dt>Phone</dt>
+                <dd>
+                  <a href="tel:+19512186355">951-218-6355</a>
+                </dd>
+              </div>
+
+              <div class="contact-item">
+                <dt>Hours</dt>
+                <dd>9:00 AM – 9:00 PM</dd>
+              </div>
+            </dl>
+
+            <div class="button-row">
+              <a class="btn btn-primary" href="tel:+19512186355">
+                Call Now
+              </a>
+
+              <a
+                class="btn btn-outline-light"
+                href="https://www.google.com/maps/dir/?api=1&destination=1820%20Columbia%20Ave%20Ste%20B4%2C%20Riverside%2C%20CA%2092507"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get Directions
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <iframe
+              title="Map showing Serenity Therapy Massage in Riverside, California"
+              src="https://www.google.com/maps?q=1820%20Columbia%20Ave%20Ste%20B4%2C%20Riverside%2C%20CA%2092507&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================
+       FOOTER
+  ======================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="Back to homepage">
+            <span class="brand-mark" aria-hidden="true">S</span>
+            <span class="brand-copy">
+              <strong>Serenity Therapy Massage</strong>
+              <small>Riverside, California</small>
+            </span>
+          </a>
+
+          <p>
+            A quiet Riverside setting for full body massage,
+            comfortable relaxation, and time away from the pace of the day.
+          </p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="#about">About</a>
+            <a href="#services">Services &amp; Pricing</a>
+            <a href="#experience">Experience</a>
+            <a href="#booking">Booking</a>
+            <a href="#faq">FAQ</a>
+          </nav>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <div class="footer-links">
+            <a href="tel:+19512186355">951-218-6355</a>
+            <span>1820 Columbia Ave Ste B4</span>
+            <span>Riverside, CA 92507</span>
+            <span>9:00 AM – 9:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>
+          © <span id="currentYear"></span> Serenity Therapy Massage.
+          All rights reserved.
+        </span>
+        <span>Tips are not included in listed menu prices.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    class="mobile-call"
+    href="tel:+19512186355"
+    aria-label="Call Serenity Therapy Massage"
+  >
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M7.4 3.5l2.2-.5 1.7 4.2-1.8 1.2c.8 2 2.3 3.5 4.3 4.3l1.2-1.8 4.2 1.7-.5 2.2c-.3 1.4-1.6 2.4-3 2.3C9.2 16.6 4.1 11.5 3.9 5c-.1-1.4.9-2.7 2.3-3l1.2-.3z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+
+  <script>
+    /* =========================================================
+       1. GLOBAL HELPERS
+    ========================================================= */
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    /* =========================================================
+       2. HEADER & MOBILE NAVIGATION
+    ========================================================= */
+    const siteHeader = document.getElementById("siteHeader");
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    const updateHeader = () => {
+      siteHeader.classList.toggle("scrolled", window.scrollY > 18);
+    };
+
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, { passive: true });
+
+    const closeMenu = () => {
+      menuToggle.classList.remove("active");
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation menu");
+      document.body.classList.remove("menu-open");
+    };
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.classList.toggle("active", isOpen);
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+      );
+      document.body.classList.toggle("menu-open", isOpen);
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 900) closeMenu();
+    });
+
+    /* =========================================================
+       3. HERO CAROUSEL
+    ========================================================= */
+    const heroSlides = [...document.querySelectorAll(".hero-slide")];
+    const heroDots = [...document.querySelectorAll(".hero-dot")];
+    let heroIndex = 0;
+    let heroTimer;
+
+    const showHeroSlide = (index) => {
+      heroIndex = (index + heroSlides.length) % heroSlides.length;
+
+      heroSlides.forEach((slide, slideIndex) => {
+        slide.classList.toggle("active", slideIndex === heroIndex);
+      });
+
+      heroDots.forEach((dot, dotIndex) => {
+        dot.classList.toggle("active", dotIndex === heroIndex);
+        dot.setAttribute(
+          "aria-current",
+          dotIndex === heroIndex ? "true" : "false"
+        );
+      });
+    };
+
+    const startHero = () => {
+      if (reduceMotion) return;
+      window.clearInterval(heroTimer);
+      heroTimer = window.setInterval(() => {
+        showHeroSlide(heroIndex + 1);
+      }, 6500);
+    };
+
+    heroDots.forEach((dot, index) => {
+      dot.addEventListener("click", () => {
+        showHeroSlide(index);
+        startHero();
+      });
+    });
+
+    showHeroSlide(0);
+    startHero();
+
+    /* =========================================================
+       4. SERVICE CAROUSELS
+    ========================================================= */
+    document.querySelectorAll("[data-carousel]").forEach((carousel) => {
+      const slides = [...carousel.querySelectorAll(".carousel-slide")];
+      const previousButton = carousel.querySelector(".carousel-prev");
+      const nextButton = carousel.querySelector(".carousel-next");
+      const dotsContainer = carousel.querySelector(".carousel-dots");
+      const interval = Number(carousel.dataset.interval) || 5000;
+
+      let currentIndex = 0;
+      let timer;
+
+      slides.forEach((_, index) => {
+        const dot = document.createElement("button");
+        dot.className = "carousel-dot";
+        dot.type = "button";
+        dot.setAttribute("aria-label", `Show massage image ${index + 1}`);
+
+        dot.addEventListener("click", () => {
+          showSlide(index);
+          restart();
+        });
+
+        dotsContainer.appendChild(dot);
+      });
+
+      const dots = [...dotsContainer.querySelectorAll(".carousel-dot")];
+
+      const showSlide = (index) => {
+        currentIndex = (index + slides.length) % slides.length;
+
+        slides.forEach((slide, slideIndex) => {
+          slide.classList.toggle("active", slideIndex === currentIndex);
+        });
+
+        dots.forEach((dot, dotIndex) => {
+          dot.classList.toggle("active", dotIndex === currentIndex);
+          dot.setAttribute(
+            "aria-current",
+            dotIndex === currentIndex ? "true" : "false"
+          );
+        });
+      };
+
+      const start = () => {
+        if (reduceMotion || slides.length < 2) return;
+        window.clearInterval(timer);
+        timer = window.setInterval(() => {
+          showSlide(currentIndex + 1);
+        }, interval);
+      };
+
+      const restart = () => {
+        window.clearInterval(timer);
+        start();
+      };
+
+      previousButton?.addEventListener("click", () => {
+        showSlide(currentIndex - 1);
+        restart();
+      });
+
+      nextButton?.addEventListener("click", () => {
+        showSlide(currentIndex + 1);
+        restart();
+      });
+
+      carousel.addEventListener("mouseenter", () => window.clearInterval(timer));
+      carousel.addEventListener("mouseleave", start);
+
+      carousel.addEventListener("focusin", () => window.clearInterval(timer));
+      carousel.addEventListener("focusout", start);
+
+      showSlide(0);
+      start();
+    });
+
+    /* =========================================================
+       5. FAQ ACCORDION
+    ========================================================= */
+    const accordionButtons = [
+      ...document.querySelectorAll(".accordion-button")
+    ];
+
+    accordionButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const isOpen = button.getAttribute("aria-expanded") === "true";
+        const panelId = button.getAttribute("aria-controls");
+        const panel = document.getElementById(panelId);
+
+        accordionButtons.forEach((otherButton) => {
+          if (otherButton !== button) {
+            otherButton.setAttribute("aria-expanded", "false");
+            const otherPanel = document.getElementById(
+              otherButton.getAttribute("aria-controls")
+            );
+            otherPanel?.classList.remove("open");
+          }
+        });
+
+        button.setAttribute("aria-expanded", String(!isOpen));
+        panel?.classList.toggle("open", !isOpen);
+      });
+    });
+
+    /* =========================================================
+       6. SCROLL REVEAL
+    ========================================================= */
+    const revealItems = [...document.querySelectorAll(".reveal")];
+
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      revealItems.forEach((item) => item.classList.add("visible"));
+    } else {
+      const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.12,
+          rootMargin: "0px 0px -45px"
+        }
+      );
+
+      revealItems.forEach((item) => revealObserver.observe(item));
+    }
+
+    /* =========================================================
+       7. BOOKING FORM PREVIEW
+    ========================================================= */
+    const bookingForm = document.getElementById("bookingForm");
+    const formMessage = document.getElementById("formMessage");
+    const dateInput = document.getElementById("preferredDate");
+
+    const today = new Date();
+    const localDate = new Date(
+      today.getTime() - today.getTimezoneOffset() * 60000
+    )
+      .toISOString()
+      .split("T")[0];
+
+    dateInput.min = localDate;
+
+    bookingForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      if (!bookingForm.checkValidity()) {
+        bookingForm.reportValidity();
+        return;
+      }
+
+      const formData = new FormData(bookingForm);
+      const guestName = formData.get("name");
+      const service = formData.get("service");
+      const date = formData.get("date");
+      const time = formData.get("time");
+      const enhancements = formData.getAll("enhancements");
+
+      const additionsText = enhancements.length
+        ? ` Selected additions: ${enhancements.join(", ")}.`
+        : "";
+
+      formMessage.innerHTML = `
+        Thank you, <strong>${escapeHTML(String(guestName))}</strong>.
+        Your request preview is for
+        <strong>${escapeHTML(String(service))}</strong>
+        on <strong>${formatDate(String(date))}</strong>
+        at <strong>${formatTime(String(time))}</strong>.
+        ${escapeHTML(additionsText)}
+        Please call <a href="tel:+19512186355"><strong>951-218-6355</strong></a>
+        to confirm availability.
+      `;
+
+      formMessage.classList.add("show");
+      formMessage.scrollIntoView({
+        behavior: reduceMotion ? "auto" : "smooth",
+        block: "nearest"
+      });
+    });
+
+    function escapeHTML(value) {
+      return value.replace(/[&<>"']/g, (character) => {
+        const characters = {
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#039;"
+        };
+        return characters[character];
+      });
+    }
+
+    function formatDate(value) {
+      if (!value) return "";
+      const date = new Date(`${value}T12:00:00`);
+
+      return new Intl.DateTimeFormat("en-US", {
+        month: "long",
+        day: "numeric",
+        year: "numeric"
+      }).format(date);
+    }
+
+    function formatTime(value) {
+      if (!value) return "";
+      const [hourValue, minuteValue] = value.split(":").map(Number);
+      const date = new Date();
+      date.setHours(hourValue, minuteValue, 0, 0);
+
+      return new Intl.DateTimeFormat("en-US", {
+        hour: "numeric",
+        minute: "2-digit"
+      }).format(date);
+    }
+
+    /* =========================================================
+       8. IMAGE FALLBACKS
+    ========================================================= */
+    document.querySelectorAll("img").forEach((image) => {
+      image.addEventListener("error", () => {
+        image.style.opacity = "0";
+        image.parentElement.style.background =
+          "linear-gradient(135deg, #19382e, #b8934f)";
+      });
+    });
+
+    /* =========================================================
+       9. FOOTER YEAR
+    ========================================================= */
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+  </script>
+</body>
+</html>
